@@ -1,4 +1,4 @@
-Premierium ratings - run of 2026-12-03 09:05 UTC (took 0:03)
+Premierium ratings - run of 2026-12-04 15:59 UTC (took 0:02)
 
 Movies: 107639 to rate, 107713 looked up, 30375 with a critics score, 60391 with an audience score, 61822 in the file
 Shows: 20083 to rate, 20095 looked up, 4074 with a critics score, 5584 with an audience score, 6070 in the file
@@ -15,7 +15,7 @@ Samples (critics / audience):
   Breaking Bad: 96 / 97, 250 reviews
 
 Run log:
-  TMDb list from 5 day(s) ago: 107639 movies, 20083 shows
+  TMDb list from 6 day(s) ago: 107639 movies, 20083 shows
   Waiting: 0 never looked up, 0 due a re-check
   MDBList allowance: 1000, used today: 0 - this run may use 975
   Looked up 0 titles in 0 MDBList requests (batch size 200)
