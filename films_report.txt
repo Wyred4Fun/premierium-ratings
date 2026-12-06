@@ -1,4 +1,4 @@
-Premierium films - run of 2026-12-05 18:25 UTC (took 0:11)
+Premierium films - run of 2026-12-06 18:16 UTC (took 0:02)
 
 Films in the ratings list: 107818; looked up: 107901; with a running time: 106881; never looked up yet: 0
 
@@ -8,8 +8,8 @@ Samples:
   casablanca: [[1943, 102, ["Humphrey Bogart", "Ingrid Bergman", "Paul Henreid", "Claude Rains", "Conrad Veidt", "Sydney Greenstreet", "Peter Lorre", "S.Z. Sakall", "Madeleine Lebeau", "Dooley Wilson"]], [2019, 105, ["Amir Karara", "Ghada Adel", "Eyad Nassar", "Amr Abdel Gelil", "Halit Ergenç", "Mahmoud El-Bezzaw
 
 Run log:
-  Film list from the ratings job: 107818 films; looked up before: 107705
+  Film list from the ratings job: 107818 films; looked up before: 107901
   Names shared by two or more films: 7198 (19171 films)
-  To look up this run: 221
-  Looked up: 221 (0 could not be asked); all done
+  To look up this run: 0
+  Looked up: 0 (0 could not be asked); all done
   In the file: 94921 names, 106788 films
