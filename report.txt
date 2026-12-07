@@ -1,11 +1,13 @@
-Premierium ratings - run of 2026-12-06 16:24 UTC (took 0:02)
+Premierium ratings - run of 2026-12-07 20:48 UTC (took 0:05)
 
-Movies: 107818 to rate, 107909 looked up, 30390 with a critics score, 60441 with an audience score, 61882 in the file
-Shows: 20129 to rate, 20140 looked up, 4078 with a critics score, 5590 with an audience score, 6075 in the file
+Movies: 107818 to rate, 107909 looked up, 30392 with a critics score, 60442 with an audience score, 61884 in the file
+Shows: 20129 to rate, 20140 looked up, 4080 with a critics score, 5591 with an audience score, 6077 in the file
 Never looked up yet: 0
-Rating sources MDBList gave: (none this run)
+Rating sources MDBList gave: imdb, letterboxd, metacritic, metacriticuser, myanimelist, popcorn, rogerebert, tmdb, tomatoes, trakt
+Allowance: one request for 28 titles counted 1 against the allowance
 Certified Fresh: 2896 movies, 1421 shows
-Titles with a review count: 34452
+Titles with a review count: 34456
+How MDBList gives the critics score: [{"source": "tomatoes", "value": 50, "score": 50, "votes": 74, "fresh": 0}, {"source": "tomatoes", "value": 60, "score": 60, "votes": 10, "fresh": 0}]
 
 Samples (critics / audience):
   The Godfather: 97 / 98, 155 reviews
@@ -15,7 +17,8 @@ Samples (critics / audience):
   Breaking Bad: 96 / 97, 250 reviews
 
 Run log:
-  TMDb list from 1 day(s) ago: 107818 movies, 20129 shows
-  Waiting: 0 never looked up, 0 due a re-check
+  TMDb list from 2 day(s) ago: 107818 movies, 20129 shows
+  Waiting: 0 never looked up, 47 due a re-check
   MDBList allowance: 1000, used today: 0 - this run may use 975
-  Looked up 0 titles in 0 MDBList requests (batch size 200)
+  MDBList: one request for 28 titles counted 1 against the allowance
+  Looked up 47 titles in 2 MDBList requests (batch size 200)
