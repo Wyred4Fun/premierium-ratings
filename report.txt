@@ -1,9 +1,10 @@
-Premierium ratings - run of 2026-12-22 15:01 UTC (took 0:02)
+Premierium ratings - run of 2026-12-23 14:55 UTC (took 0:04)
 
 Movies: 108197 to rate, 108322 looked up, 30438 with a critics score, 60534 with an audience score, 61987 in the file
 Shows: 20236 to rate, 20254 looked up, 4090 with a critics score, 5598 with an audience score, 6090 in the file
 Never looked up yet: 0
-Rating sources MDBList gave: (none this run)
+Rating sources MDBList gave: imdb, letterboxd, metacritic, metacriticuser, myanimelist, popcorn, rogerebert, tmdb, tomatoes, trakt
+Allowance: one request for 17 titles counted 1 against the allowance
 Certified Fresh: 2898 movies, 1422 shows
 Titles with a review count: 34512
 
@@ -15,7 +16,8 @@ Samples (critics / audience):
   Breaking Bad: 96 / 97, 250 reviews
 
 Run log:
-  TMDb list from 3 day(s) ago: 108197 movies, 20236 shows
-  Waiting: 0 never looked up, 0 due a re-check
+  TMDb list from 4 day(s) ago: 108197 movies, 20236 shows
+  Waiting: 0 never looked up, 31 due a re-check
   MDBList allowance: 1000, used today: 0 - this run may use 975
-  Looked up 0 titles in 0 MDBList requests (batch size 200)
+  MDBList: one request for 17 titles counted 1 against the allowance
+  Looked up 31 titles in 2 MDBList requests (batch size 200)
