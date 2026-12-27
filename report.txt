@@ -1,13 +1,13 @@
-Premierium ratings - run of 2026-12-26 14:20 UTC (took 7:02)
+Premierium ratings - run of 2026-12-27 14:37 UTC (took 0:04)
 
 Movies: 108380 to rate, 108518 looked up, 30465 with a critics score, 60589 with an audience score, 62049 in the file
-Shows: 20304 to rate, 20328 looked up, 4093 with a critics score, 5601 with an audience score, 6094 in the file
+Shows: 20304 to rate, 20328 looked up, 4092 with a critics score, 5600 with an audience score, 6092 in the file
 Never looked up yet: 0
 Rating sources MDBList gave: imdb, letterboxd, metacritic, metacriticuser, myanimelist, popcorn, rogerebert, tmdb, tomatoes, trakt
-Allowance: one request for 74 titles counted 1 against the allowance
+Allowance: one request for 37 titles counted 1 against the allowance
 Certified Fresh: 2903 movies, 1422 shows
-Titles with a review count: 34542
-How MDBList gives the critics score: [{"source": "tomatoes", "value": 74, "score": 74, "votes": 27, "fresh": 1}, {"source": "tomatoes", "value": 100, "score": 100, "votes": 9, "fresh": 0}]
+Titles with a review count: 34541
+How MDBList gives the critics score: [{"source": "tomatoes", "value": 64, "score": 64, "votes": 100, "fresh": 0}, {"source": "tomatoes", "value": 28, "score": 28, "votes": 88, "fresh": 0}]
 
 Samples (critics / audience):
   The Godfather: 97 / 98, 155 reviews
@@ -17,9 +17,8 @@ Samples (critics / audience):
   Breaking Bad: 96 / 97, 250 reviews
 
 Run log:
-  TMDb movie list: 108380 titles with 10+ votes (5476 requests)
-  TMDb tv list: 20304 titles with 10+ votes (1104 requests)
-  Waiting: 270 never looked up, 485 due a re-check
+  TMDb list from 1 day(s) ago: 108380 movies, 20304 shows
+  Waiting: 0 never looked up, 242 due a re-check
   MDBList allowance: 1000, used today: 0 - this run may use 975
-  MDBList: one request for 74 titles counted 1 against the allowance
-  Looked up 755 titles in 6 MDBList requests (batch size 200)
+  MDBList: one request for 37 titles counted 1 against the allowance
+  Looked up 242 titles in 3 MDBList requests (batch size 200)
