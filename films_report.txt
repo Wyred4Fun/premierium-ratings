@@ -1,6 +1,6 @@
-Premierium films - run of 2026-12-28 20:19 UTC (took 0:02)
+Premierium films - run of 2026-12-29 17:33 UTC (took 0:26)
 
-Films in the ratings list: 108380; looked up: 108510; with a running time: 107473; never looked up yet: 0
+Films in the ratings list: 108380; looked up: 108510; with a running time: 107485; never looked up yet: 0
 
 Samples:
   clambake: [[1967, 99]]
@@ -10,6 +10,6 @@ Samples:
 Run log:
   Film list from the ratings job: 108380 films; looked up before: 108510
   Names shared by two or more films: 7237 (19288 films)
-  To look up this run: 7
-  Looked up: 7 (0 could not be asked); all done
-  In the file: 95389 names, 107335 films
+  To look up this run: 966
+  Looked up: 966 (0 could not be asked); all done
+  In the file: 95399 names, 107347 films
