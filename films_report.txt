@@ -1,4 +1,4 @@
-Premierium films - run of 2026-12-30 17:17 UTC (took 0:02)
+Premierium films - run of 2026-12-31 17:30 UTC (took 0:02)
 
 Films in the ratings list: 108380; looked up: 108510; with a running time: 107485; never looked up yet: 0
 
@@ -10,6 +10,6 @@ Samples:
 Run log:
   Film list from the ratings job: 108380 films; looked up before: 108510
   Names shared by two or more films: 7237 (19288 films)
-  To look up this run: 9
-  Looked up: 9 (0 could not be asked); all done
+  To look up this run: 0
+  Looked up: 0 (0 could not be asked); all done
   In the file: 95399 names, 107347 films
